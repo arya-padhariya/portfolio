@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="360" viewBox="0 0 1400 360" role="img" aria-labelledby="title desc">
+  <title id="title">StreamBeaz light logo</title>
+  <desc id="desc">A charcoal circle with a lime lowercase s and orange sparkle, beside a light StreamBeaz wordmark.</desc>
+  <circle cx="180" cy="180" r="162" fill="#171914"/>
+  <text x="180" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="244" font-weight="700" letter-spacing="-14" fill="#d1f264">s</text>
+  <path d="M296 28l7 18 18 7-18 7-7 18-7-18-18-7 18-7z" fill="#ff784f"/>
+  <text x="405" y="238" font-family="Arial, sans-serif" font-size="162" letter-spacing="-7"><tspan fill="#f1f0e9" font-weight="700">stream</tspan><tspan fill="#f1f0e9" font-weight="400">beaz</tspan></text>
+</svg>

@@ -1,0 +1,20 @@
+/* Extra motion, live previews and blog */
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60;mix-blend-mode:screen;opacity:.55}
+@keyframes hover{to{translate:0 -16px}}
+.rows li{transition:background-position .6s,padding .4s;background:linear-gradient(90deg,transparent,#4a5cff33,transparent) -200% 0/200% 100% no-repeat}
+.rows li:hover{background-position:200% 0;padding-left:1rem}
+.toolkit .chips li{animation:hover 3.5s ease-in-out infinite alternate}.toolkit .chips li:nth-child(even){animation-delay:-1.8s}
+.logo-mark img{animation:turn 14s linear infinite}@keyframes turn{to{rotate:360deg}}
+.post{display:block;margin:2rem 0;padding:clamp(1.5rem,4vw,3rem);border:1px solid #ffffff22;border-radius:28px;background:linear-gradient(135deg,#171c3d,#0b0e1f);text-decoration:none;color:inherit;transition:translate .4s,box-shadow .4s}
+.post:hover{translate:0 -6px;box-shadow:0 30px 70px -30px #4a5cff}.post h3{font:700 clamp(1.4rem,3vw,2.2rem)/1.15 var(--f-display);margin:.6rem 0}.post span{display:block;margin-top:1rem;color:var(--lime)}
+.read{min-height:100vh;padding:9rem 0 5rem;animation:enter .9s ease both}.read .wrap{max-width:56rem}.read h1{margin:1.5rem 0 1rem}.read article p{margin-top:1.3rem}
+@keyframes enter{from{opacity:0;translate:0 40px}}
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2rem}.filters button{font:inherit;color:inherit;padding:.5rem 1.1rem;border-radius:99px;border:1px solid #ffffff33;background:none;cursor:pointer}.filters [aria-pressed=true]{background:var(--lime);color:#05060d}
+.read [hidden]{display:none}
+@media(prefers-reduced-motion:reduce){#sky{display:none}*{animation:none!important}}
+#project .shots .browser img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+.t-card .t-av{color:#05060d}
+/* Down button: no transform transition (it stopped the intro 40px low), plus breathing room */
+.scroll-cue{transition:scale .5s,rotate .5s,background .3s}
+.scroll-cue:hover{scale:1.1;rotate:8deg}
+.hero{padding-bottom:3rem}
